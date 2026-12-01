@@ -3,7 +3,7 @@
     background-color: hotpink;
 }
 
-.body {
+body {
     background-color: rgb(220, 241, 248);
 }
 
@@ -15,7 +15,6 @@
     /* border: 2px solid blue; */
     background-color: rgb(220, 241, 248);
     margin: 20px;
-    padding: 20px;
 }
 
 .h1 {
@@ -23,7 +22,8 @@
 }
 
 .griditem {
-    border: 2px solid green;
+    border: 0px solid green;
+    margin-bottom: 50px;
 }
 
 .griditem.leftgrid {
@@ -70,4 +70,18 @@
 .nav-item {
     margin-right: 10px;
     font-size: 18px;
+}
+
+.introduction {
+    display: flex;
+    text-align: center;
+    width: 50%;
+    border: 2px solid orange;
+}
+
+.introtext {
+    display: flex;
+    justify-content: center;
+    margin-top: 20px;
+    border: 2px solid hotpink;
 }
