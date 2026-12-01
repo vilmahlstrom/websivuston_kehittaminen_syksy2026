@@ -1,0 +1,73 @@
+.space {
+    padding: 20px;
+    background-color: hotpink;
+}
+
+.body {
+    background-color: rgb(220, 241, 248);
+}
+
+.gridcontainer {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: auto;
+    align-items: center;
+    /* border: 2px solid blue; */
+    background-color: rgb(220, 241, 248);
+    margin: 20px;
+    padding: 20px;
+}
+
+.h1 {
+    font-family: 'Arial', sans-serif;
+}
+
+.griditem {
+    border: 2px solid green;
+}
+
+.griditem.leftgrid {
+    display: flex;
+    justify-content: right;
+}
+
+.griditem.rightgrid {
+    display: flex;
+    justify-content: left;
+
+}
+
+.griditem.centergrid {
+    display: flex;
+    justify-content: center;
+
+}
+
+.navbar {
+    background-color: lightblue;
+}
+
+.logo {
+    height: 40px;
+}
+
+.caption {
+    /* border: 3px solid orange; */
+    width: 50%;
+}
+
+.photo {
+    /* border: 3px solid hotpink; */
+    width: 50%;
+    padding: 20px;
+}
+
+.btn {
+    height: 40px;
+    background-color: lightblue;
+}
+
+.nav-item {
+    margin-right: 10px;
+    font-size: 18px;
+}
