@@ -17,54 +17,75 @@ body {
     margin: 20px;
 }
 
-.h1 {
-    font-family: 'Arial', sans-serif;
+h1 {
+    padding-top: 60px;
+    font-size: 60px;
+    font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    text-align: center;
+}
+
+.homeheading {
+    font-size: 50px;
+    font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    text-align: center;
+}
+
+.homelayout {
+    /* background-image: url('Valokuvat/Sylkikuoriainen.jpg'); */
+    background-image: url('Valokuvat/maisema-aland.jpg');
+    background-position: center;
+    background-size: cover;
+    padding: 220px;
 }
 
 .griditem {
-    border: 0px solid green;
     margin-bottom: 50px;
+    /* border: 3px solid green; */
 }
 
 .griditem.leftgrid {
     display: flex;
     justify-content: right;
+    /* border: 3px solid red; */
 }
 
 .griditem.rightgrid {
     display: flex;
     justify-content: left;
-
+    /* border: 3px solid blue; */
 }
 
 .griditem.centergrid {
     display: flex;
     justify-content: center;
-
+    /* border: 3px solid yellow; */
 }
 
 .navbar {
     background-color: lightblue;
+    /* background-color: rgb(188, 173, 230) */
+}
+
+.navbar-brand {
+    margin-left: 5px;
+    margin-right: 20px
 }
 
 .logo {
-    height: 40px;
+    height: 60px;
+    margin-right: 10px;
+    margin-left: 10px;
 }
 
 .caption {
     /* border: 3px solid orange; */
-    width: 50%;
+    width: 70%;
 }
 
 .photo {
     /* border: 3px solid hotpink; */
-    width: 50%;
+    width: 60%;
     padding: 20px;
-}
-
-.btn {
-    height: 40px;
-    background-color: lightblue;
 }
 
 .nav-item {
@@ -72,16 +93,131 @@ body {
     font-size: 18px;
 }
 
+.nav-link {
+    font-weight: bold;
+}
+
 .introduction {
     display: flex;
     text-align: center;
-    width: 50%;
-    border: 2px solid orange;
+    width: 60%;
+    /* border: 2px solid orange; */
 }
 
 .introtext {
     display: flex;
     justify-content: center;
     margin-top: 20px;
-    border: 2px solid hotpink;
+    font-size: 18px
+    /* border: 2px solid hotpink; */
 }
+
+footer {
+    padding: 20px;
+    text-align: center;
+}
+
+td {
+    padding: 10px;
+    border: 2px solid black
+}
+
+.puzzlegridcontainer {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    grid-template-rows: auto;
+    align-items: center;
+    margin-top: 20px;
+    /* border: 3px solid orange; */
+
+}
+
+.puzzlegriditem {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 70px;
+    /* border: 2px solid purple; */
+}
+
+.card-body {
+    text-align: center;
+    /* border: 5px solid hotpink; */
+}
+
+.card {
+    width: 80%;
+}
+
+table {
+    /* border: 5px solid green; */
+    margin-bottom: 15px;
+    width: 100%;
+}
+
+.tableheading {
+    font-weight: bold;
+    background-color: rgb(230, 230, 230);
+}
+
+.buttongridcontainer {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    /* border: 3px solid orange; */
+}
+
+.buttongriditem {
+    display: flex;
+    /* border: 3px solid purple; */
+    justify-content: center;
+    flex: 1;
+}
+
+@media (max-width: 768px) {
+    .photo {
+        width: 100%;
+    }
+
+    .caption {
+        width: 100%;
+    }
+
+    .introduction {
+    display: flex;
+    text-align: center;
+    width: 100%;
+    border: 2px solid orange;
+    }
+}
+
+@media (max-width: 1200px) {
+    .puzzlegridcontainer {
+        grid-template-columns: 1fr 1fr 1fr;
+    }
+}
+
+@media (max-width: 1000px) {
+    .puzzlegridcontainer {
+        grid-template-columns: 1fr 1fr;
+    }
+}
+
+@media (max-width: 768px) {
+    .puzzlegridcontainer {
+        grid-template-columns: 1fr;
+
+    }
+    .card {
+        width: 60%;
+    }
+}
+
+/* Värit joita käytetään
+    Siniset:
+    background-color: lightblue;
+    background-color: rgb(220, 241, 248);
+
+    Violetit:
+    background-color: rgb(188, 173, 230);
+    background-color: rgb(228, 220, 248);
+    
+ */
