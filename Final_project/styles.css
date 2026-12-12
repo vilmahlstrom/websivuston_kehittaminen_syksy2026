@@ -1,46 +1,159 @@
-.space {
-    padding: 20px;
-    background-color: hotpink;
-}
-
+/*Koko sivuston taustaväri*/
 body {
     background-color: rgb(220, 241, 248);
 }
 
-.gridcontainer {
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    grid-template-rows: auto;
-    align-items: center;
-    /* border: 2px solid blue; */
-    background-color: rgb(220, 241, 248);
-    margin: 20px;
-}
 
-h1 {
+/* Jokaisen sivun (paitsi etusivun) alussa oleva otsikko */
+.site-heading{
     padding-top: 60px;
     font-size: 60px;
     font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
     text-align: center;
+    transition: transform 0.2s ease-in-out;
 }
 
-.homeheading {
-    font-size: 50px;
-    font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+
+/*Jokaisen sivun (paitsi etusivun) alussa oleava esittely sivulle*/
+.site-introduction-container {
+    display: flex;
+    justify-content: center;
+    margin-top: 20px;
+    font-size: 18px;
+    border: 2px solid hotpink;
+}
+
+.site-introduction {
+    display: flex;
+    text-align: center;
+    width: 60%;
+    border: 2px solid orange;
+}
+
+.huomio {
+    display: flex;
+    text-align: center;
+    justify-content: center;
+    border: 2px solid orange;
+    font-size: 30px;
+    font-weight: 1000;
+}
+
+/*Footer joka näkyy joka sivulla samanlaisena*/
+footer {
+    padding: 20px;
     text-align: center;
 }
 
-.homelayout {
-    /* background-image: url('Valokuvat/Sylkikuoriainen.jpg'); */
-    background-image: url('Valokuvat/maisema-aland.jpg');
-    background-position: center;
-    background-size: cover;
-    padding: 220px;
+.footer-icon {
+    width: 30px;
+}
+
+
+/* Navigointi joka näkyy joka sivulla samanlaisena */
+.navbar {
+    background-color: lightblue;
+}
+
+.navbar-brand {
+    margin-left: 5px;
+    margin-right: 20px
+}
+
+.logo {
+    height: 60px;
+    margin-right: 10px;
+    margin-left: 10px;
+}
+
+.nav-item {
+    margin-right: 10px;
+    font-size: 18px;
+}
+
+.nav-link {
+    font-weight: bold;
+}
+
+
+
+/*******************************************************************************/
+
+
+
+/* Etusivun yksilölliset elementit */
+@font-face {
+    font-family: peace-sans;
+    src: url(Fonts/Peace\ Sans.otf)
+}
+
+@keyframes rotate {
+    0% {transform: rotate(0deg);}
+    100% {transform: rotate(360deg);}
+}
+
+.homeheadingcontainer {
+    padding-top: 30px;
+    display: grid;
+    justify-content: center;
+    /* border: 3px solid purple; */
+}
+
+.spinlayer, .headinglayer {
+    grid-column: 1;
+    grid-row: 1;
+    justify-content: center;
+    align-items: center;
+    /* border: 3px solid red; */
+    width: 550px;
+}
+
+.headinglayer {
+    z-index: 9999;
+    align-content: center;
+    justify-content: center;
+    /* border: solid 3px yellow; */
+}
+
+.spin-img {
+    animation: rotate 12s infinite;
+    animation-timing-function: linear;
+    /* border: solid 3px green; */
+}
+
+.homeheading {
+    font-family: peace-sans;
+    letter-spacing: -10px;
+    font-size: 120px;
+    background-color: rgb(220, 241, 248);
+    padding: 10px;
+    text-align: center;
+    /* border: solid 3px hotpink; */
+    transition: transform 0.3s ease-out;
+}
+
+.homeheading:hover {
+    transform: scale(1.1);
+}
+
+/*******************************************************************************/
+
+
+
+/* Ahlström sivun yksilölliset elementit */
+.gridcontainer {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: auto;
+    /* align-items: center; */
+    border: 2px solid blue;
+    background-color: rgb(220, 241, 248);
+    margin: 20px;
 }
 
 .griditem {
     margin-bottom: 50px;
-    /* border: 3px solid green; */
+    border: 3px solid green;
 }
 
 .griditem.leftgrid {
@@ -61,67 +174,80 @@ h1 {
     /* border: 3px solid yellow; */
 }
 
-.navbar {
-    background-color: lightblue;
-    /* background-color: rgb(188, 173, 230) */
-}
-
-.navbar-brand {
-    margin-left: 5px;
-    margin-right: 20px
-}
-
-.logo {
-    height: 60px;
-    margin-right: 10px;
-    margin-left: 10px;
-}
-
 .caption {
-    /* border: 3px solid orange; */
+    border: 3px solid orange;
     width: 70%;
+    align-self: center;
 }
 
 .photo {
+    border: 3px solid hotpink;
+    width: 60%;
+    padding: 20px;
+}
+
+.suku-img {
+    border: 10px solid white;
+    border-radius: 16px;
+}
+
+/* h2 {
+    z-index: 9999;
+}
+
+h2::before {
+    content: '1';
+    font-size: 100px;
+    position: relative;
+    left: 70px;
+    top: 0;
+    color: lightblue;
+    z-index: 0;
+} */
+
+/*******************************************************************************/
+
+
+
+/* Lintugallerian yksilölliset elementit */
+.dividercontainer {
+    display: grid;
+    grid-template-columns: 80% 20%;
+    grid-template-rows: auto;
+    /* align-items: center; */
+}
+
+.leftcontainer  {
     /* border: 3px solid hotpink; */
-    width: 60%;
-    padding: 20px;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: auto;
+    row-gap: 40px;
+    margin-left: 20px
 }
 
-.nav-item {
-    margin-right: 10px;
-    font-size: 18px;
-}
-
-.nav-link {
-    font-weight: bold;
-}
-
-.introduction {
+.rightcontainer {
+    /* border: 3px solid yellow; */
     display: flex;
-    text-align: center;
-    width: 60%;
-    /* border: 2px solid orange; */
 }
 
-.introtext {
-    display: flex;
-    justify-content: center;
-    margin-top: 20px;
-    font-size: 18px
-    /* border: 2px solid hotpink; */
+.leftcontaineritem {
+    /* border: 3px solid goldenrod; */
+    align-content: center;
 }
 
-footer {
-    padding: 20px;
-    text-align: center;
+.bird-photo {
+    border: 10px solid white;
+    border-radius: 16px;
 }
 
-td {
-    padding: 10px;
-    border: 2px solid black
-}
 
+
+/*******************************************************************************/
+
+
+
+/*Speedpuzzle sivun yksilölliset elementit*/
 .puzzlegridcontainer {
     display: grid;
     grid-template-columns: 1fr 1fr 1fr 1fr;
@@ -129,7 +255,6 @@ td {
     align-items: center;
     margin-top: 20px;
     /* border: 3px solid orange; */
-
 }
 
 .puzzlegriditem {
@@ -139,19 +264,31 @@ td {
     /* border: 2px solid purple; */
 }
 
+.card {
+    width: 80%;
+    transition: transform 0.2s ease-in-out;
+    border: 2px solid white;
+    border-radius: 16px;
+}
+
+.card:hover {
+    transform: scale(1.1);
+}
+
 .card-body {
     text-align: center;
     /* border: 5px solid hotpink; */
 }
 
-.card {
-    width: 80%;
+.card-title {
+    font-size: 19px
 }
 
 table {
     /* border: 5px solid green; */
     margin-bottom: 15px;
     width: 100%;
+    background-color: rgb(243, 243, 243);
 }
 
 .tableheading {
@@ -172,6 +309,35 @@ table {
     flex: 1;
 }
 
+.btn-primary {
+    background-color: lightblue;
+    color: black;
+    border-color: white;
+}
+
+
+
+/*******************************************************************************/
+
+
+
+/*Responsiivisuuteen vaikuttavat muokkaukset viimeiseksi
+ettei niitä vahingossa ylikirjoiteta*/
+
+/*Etusivun responsiivisuus*/
+@media (max-width: 768px) {
+    .spinlayer, .headinglayer {
+        width: 350px;
+    }
+
+    .homeheading {
+        font-size: 60px;
+        letter-spacing: -5px;
+    }
+}
+
+
+/*Ahlström sivun responsiivisuus*/
 @media (max-width: 768px) {
     .photo {
         width: 100%;
@@ -182,13 +348,18 @@ table {
     }
 
     .introduction {
-    display: flex;
-    text-align: center;
     width: 100%;
-    border: 2px solid orange;
     }
 }
 
+/*Lintugallerian responsiicisuus*/
+@media (max-width: 768px) {
+    .leftcontainer {
+        grid-template-columns: 1fr;
+    }
+}
+
+/*Speedpuzzle sivun responsiivisuus (asteittain)*/
 @media (max-width: 1200px) {
     .puzzlegridcontainer {
         grid-template-columns: 1fr 1fr 1fr;
@@ -211,10 +382,13 @@ table {
     }
 }
 
+
+
 /* Värit joita käytetään
-    Siniset:
+    Siniset (navbar ja tausta):
     background-color: lightblue;
     background-color: rgb(220, 241, 248);
+
 
     Violetit:
     background-color: rgb(188, 173, 230);
