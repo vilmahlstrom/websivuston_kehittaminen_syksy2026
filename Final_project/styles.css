@@ -24,7 +24,7 @@ body {
 }
 
 .site-introduction {
-    display: flex;
+    display: grid;
     text-align: center;
     justify-content: center;
     width: 60%;
@@ -56,6 +56,7 @@ footer {
 /* Navigointi joka näkyy joka sivulla samanlaisena */
 .navbar {
     background-color: lightblue;
+    border-bottom: 3px solid rgb(137, 182, 197);
 }
 
 .navbar-brand {
@@ -90,10 +91,41 @@ footer {
     src: url(Fonts/Peace\ Sans.otf)
 }
 
-@keyframes rotate {
-    0% {transform: rotate(0deg);}
+@keyframes rotate-circle {
+    0% {transform: rotate(0deg)}
     100% {transform: rotate(360deg);}
 }
+
+@keyframes move {
+    0% {transform: rotate(0deg) scale(1);}
+    50% {transform: rotate(180deg) scale(1.2)}
+    100% {transform: rotate(360deg) scale(1);}
+}
+
+@keyframes scale {
+    0% {transform: scale(1);}
+    100% {transform: scale(1.2);}
+}
+
+@keyframes rave {
+    0% {background-color: #cb6ce6;}
+    16% {background-color: #ff66c4;}
+    32% {background-color:#ff914d;}
+    49% {background-color:#ffde59;}
+    66% {background-color:#7ed957;}
+    82% {background-color:#0cc0df;}
+    100% {background-color:#cb6ce6;}
+}
+
+@keyframes pulse {
+    0% {background-color: lightblue;}
+    100% {background-color: rgb(122, 199, 228);}
+}
+
+/* @keyframes scale {
+    0% {transform: scale(1);}
+    100% {transform: scale(1.5);}
+} */
 
 .homeheadingcontainer {
     padding-top: 80px;
@@ -120,7 +152,7 @@ footer {
 }
 
 .spin-img {
-    animation: rotate 12s infinite;
+    animation: rotate-circle 12s infinite;
     animation-timing-function: linear;
     /* border: solid 3px green; */
 }
@@ -143,27 +175,10 @@ footer {
 .arrow-container {
     display: grid;
     grid-template-columns: 1fr 1fr;
-    
+
     justify-content: right;
     /* border: 3px solid rosybrown */
     margin-bottom: 200px
-}
-
-.arrow-item {
-    width: 10%;
-    /* border: 3px solid green; */
-    text-align: center;
-    justify-self: center;
-}
-
-.arrow1 {
-    margin-left: 100px;
-    justify-self: left;
-}
-
-.arrow2 {
-    margin-right: 100px;
-    justify-self: right;
 }
 
 .home-intro-container {
@@ -176,6 +191,11 @@ footer {
 
 .home-intro-right {
     font-size: 18px;
+}
+
+.home-intro-left {
+    display: flex;
+    align-items: center;
 }
 
 .home-intro-heading {
@@ -191,6 +211,33 @@ footer {
     border-radius: 100px;
     width: 90%;
     align-self: center;
+}
+
+.form-container {
+    display: grid;
+    grid-template-columns: 40% 60%;
+}
+
+.form-right {
+    padding-left: 20px
+}
+
+input {
+    width: 60%;
+}
+
+textarea {
+    width: 60%;
+}
+
+.form-submit {
+    width: 100px;
+    background-color: lightblue;
+}
+
+.form-submit:hover {
+    animation: scale 0.5s infinite alternate, pulse 0.5s infinite alternate;
+    animation-timing-function: linear;
 }
 
 /*******************************************************************************/
@@ -261,7 +308,6 @@ footer {
 
 
 /* Lintugallerian yksilölliset elementit */
-
 .bird-container  {
     /* border: 3px solid hotpink; */
     display: grid;
@@ -278,7 +324,7 @@ footer {
 }
 
 .left-text {
-    padding-left: 80px;    
+    padding-left: 80px;
 }
 
 .bird-photo {
@@ -365,6 +411,9 @@ footer {
     /* border: 2px solid purple; */
 }
 
+
+
+
 .card {
     width: 80%;
     transition: transform 0.2s ease-in-out;
@@ -410,7 +459,7 @@ table {
     flex: 1;
 }
 
-.btn-primary {
+.btn-card {
     background-color: lightblue;
     color: black;
     border-color: white;
@@ -418,12 +467,134 @@ table {
 
 
 
-/*******************************************************************************/
 
+.huomio-background-container {
+    margin: 20px;
+    padding: 10px;
+    background-color: white;
+    border: 5px solid lightblue;
+    border-radius: 16px;
+}
+
+
+
+
+
+.competition-btn-container {
+    row-gap: 30px;
+    padding: 30px;
+    margin-top: -20px;
+    margin-bottom: 50px;
+}
+
+.wjpc-btn-container {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr 1fr 1fr;
+    grid-template-rows: auto;
+
+    width: 60%;
+    justify-self: center;
+    row-gap: 20px;
+}
+
+.sm-btn-container {
+    display: flex;
+    justify-self: center;
+    justify-content: space-evenly;
+
+    width: 60%;
+    margin-top: 30px;
+}
+
+.btn-wjpc {
+    height: 40px;
+    background-color: lightblue;
+    color: black;
+    border-color: white;
+
+    justify-self: center;
+    width: 80%;
+    font-size: 16px;
+    align-content: center;
+}
+
+.btn-sm {
+    height: 40px;
+    background-color: lightblue;
+    color: black;
+    border-color: white;
+
+    font-size: 16px;
+    text-align: center;
+    align-content: center;
+    height: 40px;
+    border-color: rgb(137, 182, 197);
+    width: 25%;
+}
+
+
+
+
+.btn-wjpc-2026:hover {
+    background-color: #ff66c4;
+    color: black;
+    border-color: white;
+}
+
+.btn-wjpc-2025:hover {
+    background-color: #ff914d;
+    color: black;
+    border-color: white;
+}
+
+.btn-wjpc-2024:hover {
+    background-color: #ffde59;
+    color: black;
+    border-color: white;
+}
+
+.btn-wjpc-2023:hover {
+    background-color: #7ed957;
+    color: black;
+    border-color: white;
+}
+
+.btn-wjpc-2022:hover {
+    background-color: #0cc0df;
+    color: black;
+    border-color: white;
+}
+
+.btn-wjpc-2019:hover {
+    background-color: #cb6ce6;
+    color: black;
+    border-color: white;
+}
+
+.btn-sm-2026:hover {
+    background-image: linear-gradient(to right, #ff66c4, #ff914d);
+    color: black;
+    border-color: white;
+}
+
+.btn-sm-2025:hover {
+    background-image: linear-gradient(to right, #ffde59, #7ed957);
+    color: black;
+    border-color: white;
+}
+
+.btn-sm-2024:hover {
+    background-image: linear-gradient(to right, #0cc0df, #cb6ce6);
+    color: black;
+    border-color: white;
+}
+
+/*******************************************************************************/
 
 
 /*Responsiivisuuteen vaikuttavat muokkaukset viimeiseksi
 ettei niitä vahingossa ylikirjoiteta*/
+
 
 /*Etusivun responsiivisuus*/
 @media (max-width: 768px) {
@@ -443,6 +614,14 @@ ettei niitä vahingossa ylikirjoiteta*/
     .home-intro-heading {
         font-size: 55px;
         letter-spacing: -5px;
+    }
+
+    .form-container {
+        grid-template-columns: 1fr;
+    }
+
+    .form-right {
+        padding: 0px;
     }
 }
 
@@ -469,12 +648,14 @@ ettei niitä vahingossa ylikirjoiteta*/
     }
 }
 
+
 /*Lintugallerian responsiicisuus*/
 @media (max-width: 768px) {
     .bird-container {
         grid-template-columns: 1fr;
     }
 }
+
 
 /*Speedpuzzle sivun responsiivisuus (asteittain)*/
 @media (max-width: 1200px) {
@@ -486,6 +667,15 @@ ettei niitä vahingossa ylikirjoiteta*/
 @media (max-width: 1000px) {
     .puzzlegridcontainer {
         grid-template-columns: 1fr 1fr;
+    }
+
+    .wjpc-btn-container {
+        grid-template-columns: 1fr 1fr 1fr;
+        width: 70%;
+    }
+
+    .sm-btn-container {
+        width: 70%;
     }
 }
 
@@ -499,16 +689,22 @@ ettei niitä vahingossa ylikirjoiteta*/
     }
 }
 
+@media (max-width: 1400px) {
+    .btn-wjpc {
+        height: 80px
+    }
+}
 
+@media (max-width: 760px) {
+    .btn-sm {
+        height: 80px
+    }
+}
 
 /* Värit joita käytetään
     Siniset (navbar ja tausta):
     background-color: lightblue;
     background-color: rgb(220, 241, 248);
+    rgb(137, 182, 197);
 
-
-    Violetit:
-    background-color: rgb(188, 173, 230);
-    background-color: rgb(228, 220, 248);
-    
  */
