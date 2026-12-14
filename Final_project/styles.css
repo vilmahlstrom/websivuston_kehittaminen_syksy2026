@@ -211,6 +211,12 @@ footer {
     border-radius: 100px;
     width: 90%;
     align-self: center;
+    transition: transform 0.2s ease-in-out;
+    
+}
+
+.home-intro-photo:hover {
+    transform: scale(1.05);
 }
 
 .form-container {
