@@ -265,7 +265,7 @@ textarea {
     display: flex;
     justify-content: right;
     /* border: 3px solid red; */
-    margin-right: -50px;
+    margin-right: -10px;
 }
 
 .griditem.rightgrid {
