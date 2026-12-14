@@ -510,7 +510,7 @@ table {
     height: 40px;
     background-color: lightblue;
     color: black;
-    border-color: white;
+    border-color: rgb(137, 182, 197);
 
     justify-self: center;
     width: 80%;
@@ -522,13 +522,12 @@ table {
     height: 40px;
     background-color: lightblue;
     color: black;
-    border-color: white;
+    border-color: rgb(137, 182, 197);
 
     font-size: 16px;
     text-align: center;
     align-content: center;
     height: 40px;
-    border-color: rgb(137, 182, 197);
     width: 25%;
 }
 
